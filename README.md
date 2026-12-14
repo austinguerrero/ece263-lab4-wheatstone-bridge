@@ -9,10 +9,12 @@ Measured nine resistors across five decades by balancing a Wheatstone bridge ins
 
 - Built three bridges with 1/100, 1:1, and 100:1 ratio arms, a decade resistance box, and a galvanometer.
 - Every estimate landed within 2.8% of the DMM reading, and five of nine within 1% (best: 0.17% on 470 Ω).
-- Traced the error to contact resistance on the low-ratio bridge and decade-box resolution on the high-ratio bridge.
+- Traced the error to contact resistance on the low-ratio bridge, coarse dial settings on the 1:1 bridge, and a faint galvanometer null on the high-ratio bridge.
+- Restored the "470 kΩ" row to the values recorded on the lab worksheet, which show the part in the circuit was actually a 47 kΩ resistor (bridge 46.24 kΩ vs. DMM 45.97 kΩ, 0.58%).
 
 ## Report
-- 📄 [Full report (PDF)](Guerrero_ECE263_Lab4_Wheatstone_Bridge.pdf)
+- [Full report (PDF)](Guerrero_ECE263_Lab4_Wheatstone_Bridge.pdf)
+- Revised December 2026; corrections are listed in the report’s Revision Notes.
 
 ## Figures
 
